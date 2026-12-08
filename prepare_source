@@ -19,4 +19,4 @@ popd
 
 apply_patches
 
-add_sbom "$dir/src" "" "runc" "$version_orig"
+add_sbom "$dir/src" "" "runc" "$version_orig" "application"
